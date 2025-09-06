@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+      "target": "ESNext",
+      "lib": ["DOM", "ESNext"],
+      "jsx": "react-jsx",
+      "module": "ESNext",
+      "moduleResolution": "bundler",
+      "strict": true,
+      "skipLibCheck": true,
+      "esModuleInterop": true
+    },
+    "include": ["src"]
+  }  
